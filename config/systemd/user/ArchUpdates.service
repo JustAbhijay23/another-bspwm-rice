@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for available updates
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/bspwm/bin/Updates
+
+[Install]
+WantedBy=default.target
+

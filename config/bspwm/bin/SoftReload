@@ -1,0 +1,45 @@
+#!/bin/sh
+# =============================================================
+# Author: abhijay
+# Repo:   https://github.com/abhijay/abhijay-dotfiles
+# Date:   02.02.2025 16:50:44
+#
+# SoftReload - Dynamic reloading of graphical components
+# Features:
+#   ✔ Reload the lemonbar panel.
+#   ✔ Reload DUNST, XSETTINGSD and SXHKD daemons and their configurations.
+#   ✔ Sends a notification that the configuration has been successfully reloaded.
+#
+# Copyright (C) 2021-2026 abhijay <z0mbi3.zk@protonmail.com>
+# Licensed under GPL-3.0 license
+# =============================================================
+
+CONFIG_DIR="$HOME/.config/bspwm"
+DUNST_CONFIG="$HOME/.config/dunst/dunstrc"
+read -r CURRENT_RICE < "$CONFIG_DIR"/.rice
+reloaded=""
+
+# Reload the lemonbar panel (kills any existing instance and starts a new one)
+pkill -x lemonbar >/dev/null 2>&1
+"$CONFIG_DIR"/src/bar.sh &
+reloaded="${reloaded}• Lemonbar\n"
+
+# Reload Dunst notification daemon
+dunstctl reload 2>/dev/null &&
+reloaded="${reloaded}• Dunst\n"
+
+# Reload xsettingsd (gtk themes) daemon
+pkill -1 xsettingsd 2>/dev/null &&
+reloaded="${reloaded}• Gtk Colors\n"
+
+# Reload sxhkd hotkey daemon
+pkill -USR1 -x sxhkd 2>/dev/null &&
+reloaded="${reloaded}• SXHKD\n"
+
+# Send notification
+if [ -n "$reloaded" ]; then
+    dunstify \
+        -i dialog-information \
+        "Environment Reloaded!" \
+        "$reloaded"
+fi
