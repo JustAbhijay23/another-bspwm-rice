@@ -53,6 +53,27 @@ IF YOU FACE ANY PROBLEMS WITH DOTFILES CONTACT ME ON TELEGRAM
 
 IF U WANT TO SUPPORT ME WITH SOME KIND WORDS I WILL REALLY APPRECIATE IT MEANS A LOT FOR A STUDENT
 
+##OH YEAH SOME KEYBINDS U SHOULD KNOW 
+
+Keys                  Action
+super + x             Close Windows
+super + Enter         Open a terminal
+super + alt + Enter   Open a floating terminal
+alt + @space          Display menu to select a theme
+super + @space        Apps Menu
+super + alt + @space  Bar Selector
+super + alt + w       Opens a menu to select a wallpaper
+super + alt + h       Hides bar/s
+super + alt + u       Unhide bar/s
+super + alt + s       Takes screenshot
+ctrl + alt + [plus,minus,t]  Changes transparency on focused window
+ctrl + super + alt + p  Power off computer
+ctrl + super + alt + r  Restart computer
+ctrl + super + alt + k  Brute kill a window/process
+super + alt + r       Restart bspwm
+alt + F1              Show keybinds cheatsheet
+
+
 
 ## License
 GPL-3.0. Based on gh0stzk/dotfiles.
