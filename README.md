@@ -55,24 +55,27 @@ IF U WANT TO SUPPORT ME WITH SOME KIND WORDS I WILL REALLY APPRECIATE IT MEANS A
 
 ##OH YEAH SOME KEYBINDS U SHOULD KNOW 
 
-Keys                  Action
-super + x             Close Windows
-super + Enter         Open a terminal
-super + alt + Enter   Open a floating terminal
-alt + @space          Display menu to select a theme
-super + @space        Apps Menu
-super + alt + @space  Bar Selector
-super + alt + w       Opens a menu to select a wallpaper
-super + alt + h       Hides bar/s
-super + alt + u       Unhide bar/s
-super + alt + s       Takes screenshot
-ctrl + alt + [plus,minus,t]  Changes transparency on focused window
-ctrl + super + alt + p  Power off computer
-ctrl + super + alt + r  Restart computer
-ctrl + super + alt + k  Brute kill a window/process
-super + alt + r       Restart bspwm
-alt + F1              Show keybinds cheatsheet
+⌨️ Keybindings
 
+Key Combination| Action
+"Super + X"| Close Window
+"Super + Enter"| Open Terminal
+"Super + Alt + Enter"| Open Floating Terminal
+"Alt + Space"| Display Theme Selector
+"Super + Space"| Open Application Menu
+"Super + Alt + Space"| Open Bar Selector
+"Super + Alt + W"| Open Wallpaper Selector
+"Super + Alt + H"| Hide Bars
+"Super + Alt + U"| Unhide Bars
+"Super + Alt + S"| Take Screenshot
+"Ctrl + Alt + Plus"| Increase Focused Window Transparency
+"Ctrl + Alt + Minus"| Decrease Focused Window Transparency
+"Ctrl + Alt + T"| Change Focused Window Transparency
+"Ctrl + Super + Alt + P"| Power Off Computer
+"Ctrl + Super + Alt + R"| Restart Computer
+"Ctrl + Super + Alt + K"| Force Kill Window/Process
+"Super + Alt + R"| Restart BSPWM
+"Alt + F1"| Show Keybindings Cheatsheet ( may not work 🤫)
 
 
 ## License
